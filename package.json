@@ -1,0 +1,13 @@
+{
+  "name": "thiranx-scanner",
+  "version": "0.1.0",
+  "description": "Mini vulnerability scanner with web UI (demo)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  }
+}
