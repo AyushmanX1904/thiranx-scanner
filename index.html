@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Thiranx Mini Scanner</title>
+    <style>
+      body { font-family: Arial, Helvetica, sans-serif; margin:20px }
+      input, button, textarea { font-size: 14px }
+      .result { white-space: pre-wrap; background:#f6f6f6; padding:10px; border:1px solid #ddd }
+    </style>
+  </head>
+  <body>
+    <h1>Thiranx Mini Vulnerability Scanner</h1>
+    <p>Enter a host (IP or hostname) and optional ports (comma or range like 1-1024). Default scans common ports.</p>
+    <div>
+      <label>Target: <input id="target" placeholder="example.com or 1.2.3.4" /></label>
+    </div>
+    <div>
+      <label>Ports: <input id="ports" placeholder="21,22,80 or 1-1024" /></label>
+    </div>
+    <div>
+      <button id="scan">Start Scan</button>
+      <button id="download" disabled>Download Report</button>
+    </div>
+    <h3>Report</h3>
+    <div id="out" class="result">No report yet</div>
+    <script src="scanner.js"></script>
+  </body>
+</html>
